@@ -36,8 +36,8 @@ class BaseScraper(ABC):
             )
         }
 
-    @abstractmethod
     @classmethod
+    @abstractmethod
     def save(cls, data, path: str, **kwargs) -> None:
         """データを保存する抽象メソッド
 
